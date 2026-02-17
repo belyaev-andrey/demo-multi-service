@@ -20,6 +20,7 @@ public record TicketDto(
         @NotNull(message = "Price is required")
         @Positive(message = "Price must be positive")
         BigDecimal price,
-        Integer seatNumber
+        Integer seatNumber,
+        Long personId
 ) {
 }

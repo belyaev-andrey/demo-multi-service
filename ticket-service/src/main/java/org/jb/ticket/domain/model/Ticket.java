@@ -17,12 +17,13 @@ public class Ticket {
     private LocalDateTime eventDate;
     private BigDecimal price;
     private Integer seatNumber;
+    private Long personId;
 
     public Ticket() {
     }
 
     public Ticket(Long id, String eventName, String performerName, String venue,
-                  LocalDateTime eventDate, BigDecimal price, Integer seatNumber) {
+                  LocalDateTime eventDate, BigDecimal price, Integer seatNumber, Long personId) {
         this.id = id;
         this.eventName = eventName;
         this.performerName = performerName;
@@ -30,6 +31,7 @@ public class Ticket {
         this.eventDate = eventDate;
         this.price = price;
         this.seatNumber = seatNumber;
+        this.personId = personId;
     }
 
     public Long getId() {
@@ -86,6 +88,14 @@ public class Ticket {
 
     public void setSeatNumber(Integer seatNumber) {
         this.seatNumber = seatNumber;
+    }
+
+    public Long getPersonId() {
+        return personId;
+    }
+
+    public void setPersonId(Long personId) {
+        this.personId = personId;
     }
 
 }
