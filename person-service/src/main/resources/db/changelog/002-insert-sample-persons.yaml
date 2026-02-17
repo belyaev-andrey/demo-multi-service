@@ -1,0 +1,70 @@
+databaseChangeLog:
+  - changeSet:
+      id: 002-insert-sample-persons
+      author: system
+      changes:
+        - insert:
+            schemaName: person
+            tableName: persons
+            columns:
+              - column:
+                  name: first_name
+                  value: John
+              - column:
+                  name: last_name
+                  value: Doe
+              - column:
+                  name: email
+                  value: john.doe@example.com
+        - insert:
+            schemaName: person
+            tableName: persons
+            columns:
+              - column:
+                  name: first_name
+                  value: Jane
+              - column:
+                  name: last_name
+                  value: Smith
+              - column:
+                  name: email
+                  value: jane.smith@example.com
+        - insert:
+            schemaName: person
+            tableName: persons
+            columns:
+              - column:
+                  name: first_name
+                  value: Robert
+              - column:
+                  name: last_name
+                  value: Johnson
+              - column:
+                  name: email
+                  value: robert.johnson@example.com
+        - insert:
+            schemaName: person
+            tableName: persons
+            columns:
+              - column:
+                  name: first_name
+                  value: Emily
+              - column:
+                  name: last_name
+                  value: Davis
+              - column:
+                  name: email
+                  value: emily.davis@example.com
+        - insert:
+            schemaName: person
+            tableName: persons
+            columns:
+              - column:
+                  name: first_name
+                  value: Michael
+              - column:
+                  name: last_name
+                  value: Wilson
+              - column:
+                  name: email
+                  value: michael.wilson@example.com

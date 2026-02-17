@@ -1,0 +1,14 @@
+databaseChangeLog:
+  - changeSet:
+      id: 002-add-person-id-column
+      author: system
+      changes:
+        - addColumn:
+            schemaName: ticket
+            tableName: tickets
+            columns:
+              - column:
+                  name: person_id
+                  type: BIGINT
+                  constraints:
+                    nullable: true

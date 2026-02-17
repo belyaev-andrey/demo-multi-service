@@ -1,0 +1,180 @@
+databaseChangeLog:
+  - changeSet:
+      id: 003-insert-sample-tickets
+      author: system
+      changes:
+        - insert:
+            schemaName: ticket
+            tableName: tickets
+            columns:
+              - column:
+                  name: event_name
+                  value: Rock Concert 2026
+              - column:
+                  name: performer_name
+                  value: The Rolling Stones
+              - column:
+                  name: venue
+                  value: Madison Square Garden
+              - column:
+                  name: event_date
+                  value: 2026-06-15T20:00:00
+              - column:
+                  name: price
+                  value: 150.00
+              - column:
+                  name: seat_number
+                  value: 101
+              - column:
+                  name: person_id
+                  value: 1
+        - insert:
+            schemaName: ticket
+            tableName: tickets
+            columns:
+              - column:
+                  name: event_name
+                  value: Jazz Night
+              - column:
+                  name: performer_name
+                  value: Miles Davis Tribute Band
+              - column:
+                  name: venue
+                  value: Blue Note Jazz Club
+              - column:
+                  name: event_date
+                  value: 2026-07-20T21:00:00
+              - column:
+                  name: price
+                  value: 75.00
+              - column:
+                  name: seat_number
+                  value: 25
+              - column:
+                  name: person_id
+                  value: 2
+        - insert:
+            schemaName: ticket
+            tableName: tickets
+            columns:
+              - column:
+                  name: event_name
+                  value: Classical Symphony
+              - column:
+                  name: performer_name
+                  value: New York Philharmonic
+              - column:
+                  name: venue
+                  value: Carnegie Hall
+              - column:
+                  name: event_date
+                  value: 2026-08-05T19:30:00
+              - column:
+                  name: price
+                  value: 120.00
+              - column:
+                  name: seat_number
+                  value: 45
+              - column:
+                  name: person_id
+                  value: 3
+        - insert:
+            schemaName: ticket
+            tableName: tickets
+            columns:
+              - column:
+                  name: event_name
+                  value: Pop Music Festival
+              - column:
+                  name: performer_name
+                  value: Taylor Swift
+              - column:
+                  name: venue
+                  value: MetLife Stadium
+              - column:
+                  name: event_date
+                  value: 2026-09-10T18:00:00
+              - column:
+                  name: price
+                  value: 200.00
+              - column:
+                  name: seat_number
+                  value: 250
+              - column:
+                  name: person_id
+                  value: 4
+        - insert:
+            schemaName: ticket
+            tableName: tickets
+            columns:
+              - column:
+                  name: event_name
+                  value: Country Music Awards
+              - column:
+                  name: performer_name
+                  value: Luke Bryan
+              - column:
+                  name: venue
+                  value: Grand Ole Opry
+              - column:
+                  name: event_date
+                  value: 2026-10-12T20:30:00
+              - column:
+                  name: price
+                  value: 95.00
+              - column:
+                  name: seat_number
+                  value: 88
+              - column:
+                  name: person_id
+                  value: 5
+        - insert:
+            schemaName: ticket
+            tableName: tickets
+            columns:
+              - column:
+                  name: event_name
+                  value: Rock Concert 2026
+              - column:
+                  name: performer_name
+                  value: The Rolling Stones
+              - column:
+                  name: venue
+                  value: Madison Square Garden
+              - column:
+                  name: event_date
+                  value: 2026-06-15T20:00:00
+              - column:
+                  name: price
+                  value: 150.00
+              - column:
+                  name: seat_number
+                  value: 102
+              - column:
+                  name: person_id
+                  value: 2
+        - insert:
+            schemaName: ticket
+            tableName: tickets
+            columns:
+              - column:
+                  name: event_name
+                  value: Jazz Night
+              - column:
+                  name: performer_name
+                  value: Miles Davis Tribute Band
+              - column:
+                  name: venue
+                  value: Blue Note Jazz Club
+              - column:
+                  name: event_date
+                  value: 2026-07-20T21:00:00
+              - column:
+                  name: price
+                  value: 75.00
+              - column:
+                  name: seat_number
+                  value: 26
+              - column:
+                  name: person_id
+                  value: 1

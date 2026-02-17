@@ -1,0 +1,5 @@
+databaseChangeLog:
+  - include:
+      file: db/changelog/001-create-person-schema.yaml
+  - include:
+      file: db/changelog/002-create-persons-table.yaml
